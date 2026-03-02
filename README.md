@@ -42,6 +42,31 @@ It's a workday
 
 ---
 
+---
+
+## Exercise 2
+
+### Statement
+
+Create an enum named `Level` with the values `LOW`, `MEDIUM`, and `HIGH`.  
+Create a class `Task` that contains a `Level` property and demonstrate how the behavior changes depending on the level.
+
+### Implementation
+
+- A nested enum `Level` defines the possible task levels.
+- The `Task` class contains a name and a level.
+- A constructor initializes both properties.
+- A method prints different information depending on the task level using a `switch` statement.
+- Different `Task` objects are created in `Main` to demonstrate behavior changes.
+
+### Example Output
+
+```
+This task has low priority.
+This task has medium priority.
+This task has high priority.
+```
+
 ## Class Responsibilities
 
 ### Main
@@ -54,6 +79,12 @@ It's a workday
 
 - Contains the `Day` enum
 - Implements the logic to classify days using a switch statement
+
+### Task
+
+- Represents a task with a name and a level
+- Contains the `Level` enum
+- Implements behavior that changes depending on the task level
 
 ---
 

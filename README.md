@@ -67,6 +67,32 @@ This task has medium priority.
 This task has high priority.
 ```
 
+---
+
+## Exercise 3
+
+### Statement
+
+Add methods inside an enum to demonstrate that enums can contain logic and behavior.  
+Create a method named `getColor()` inside the `Level` enum that returns a color depending on the level value.
+
+### Implementation
+
+- The `Level` enum was extended to include additional behavior.
+- Each enum value (`LOW`, `MEDIUM`, `HIGH`) stores its own color.
+- A private attribute stores the color for each level.
+- A private constructor initializes the color when each enum value is created.
+- A public method `getColor()` returns the color associated with the level.
+- The method is invoked from `Main` to demonstrate that enums can contain logic and data.
+
+### Example Output
+
+```
+green
+yellow
+red
+```
+
 ## Class Responsibilities
 
 ### Main

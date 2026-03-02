@@ -93,6 +93,31 @@ yellow
 red
 ```
 
+## Exercise 4
+
+### Statement
+
+Convert a `String` into an enum using `valueOf()` and handle errors if the value is not valid.
+
+### Implementation
+
+- A method receives a `String` representing a level value.
+- The method attempts to convert the text into a `Level` enum using `Level.valueOf()`.
+- The conversion is wrapped inside a `try-catch` block.
+- If the value matches an existing enum constant, the converted enum is used normally.
+- If the value is invalid, an `IllegalArgumentException` is captured and a controlled error message is displayed.
+- The logic is separated into a reusable static method to keep `Main` clean.
+
+### Example Output
+
+```
+Converted level: LOW
+Color: green
+Invalid level value: low
+Converted level: HIGH
+Color: red
+```
+
 ## Class Responsibilities
 
 ### Main

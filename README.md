@@ -265,3 +265,28 @@ Is this date older than today? true
 ```
 
 ---
+
+## Exercise 6
+
+### Statement
+
+Create an agenda that stores appointments using `LocalDateTime` and display only the upcoming ones.
+
+### Implementation
+
+- An `Appointment` class represents a single appointment with a title and a `LocalDateTime` value.
+- An `Agenda` class manages a collection of appointments using an `ArrayList<Appointment>`.
+- The agenda provides a method to add new appointments.
+- A method iterates through all stored appointments and compares each one with the current date and time using `isAfter()`.
+- Only future appointments are printed to the console.
+- `Main` creates several appointments (past and future) to demonstrate the filtering behavior.
+
+### Example Output
+
+```
+Upcoming appointments:
+Gym - 2026-03-03T23:04:52
+Study Java - 2026-03-04T20:04:52
+```
+
+---

@@ -220,3 +220,25 @@ Modified date: 2026-04-07
 ```
 
 ---
+
+## Exercise 4
+
+### Statement
+
+Format a date using `DateTimeFormatter` in different formats.
+
+### Implementation
+
+- A `LocalDateTime` instance is created to represent a specific date and time.
+- Different `DateTimeFormatter` objects are created using `DateTimeFormatter.ofPattern()`.
+- Each formatter applies a different pattern to demonstrate multiple date formats.
+- The formatted results are printed to the console.
+
+### Example Output
+
+```
+First format: 03-03-2026 12:49:52
+Second format: 03-03-2026 52:49:12
+```
+
+---

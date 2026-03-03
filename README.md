@@ -1,5 +1,3 @@
-
-
 # S1-Tasca9 – Enums, Dates & Records
 
 ## Description
@@ -175,3 +173,27 @@ Display the current date and time using:
 - The current date and time together are obtained using `LocalDateTime.now()`.
 - Each value is printed to the console using the default ISO-8601 format provided by the `java.time` API.
 
+---
+
+## Exercise 2
+
+### Statement
+
+Calculate the difference between two dates using `Period` or `Duration`.
+
+### Implementation
+
+- Two dates are created using the `LocalDate` class.
+- One date represents the current date using `LocalDate.now()`.
+- A second date is created manually using `LocalDate.of()`.
+- The difference between both dates is calculated using `Period.between(startDate, endDate)`.
+- The resulting period represents the difference in years, months, and days.
+- The result is printed to the console using the default ISO-8601 period format.
+
+### Example Output
+
+```
+P35Y9M8D
+```
+
+---

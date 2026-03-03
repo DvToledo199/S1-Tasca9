@@ -197,3 +197,26 @@ P35Y9M8D
 ```
 
 ---
+
+## Exercise 3
+
+### Statement
+
+Add or subtract days, months, or hours from a date using the Java Time API.
+
+### Implementation
+
+- The current date is obtained using `LocalDate.now()`.
+- A new date is created by modifying the original date using `plusDays()`.
+- The original date remains unchanged because `LocalDate` objects are immutable.
+- The modified date is stored in a new variable.
+- Both the current date and the modified date are printed to the console.
+
+### Example Output
+
+```
+Current date: 2026-03-03
+Modified date: 2026-04-07
+```
+
+---

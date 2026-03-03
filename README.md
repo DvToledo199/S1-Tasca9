@@ -144,3 +144,34 @@ Color: red
 - Java 16 or higher
 - Use enums to represent fixed values
 - Separate logic from the main class
+
+---
+
+# Level 2 – Date and Time (java.time API)
+
+## Overview
+
+This level introduces the Java 8 `java.time` API, designed to work with dates and times in a clear, safe, and modern way.  
+It replaces the old `Date` and `Calendar` classes, which were difficult to use and prone to errors.
+
+The goal is to learn how to represent time precisely, perform temporal calculations, compare dates, format outputs, and manage schedules or planning systems.
+
+---
+
+## Exercise 1
+
+### Statement
+
+Display the current date and time using:
+
+- `LocalDate`
+- `LocalTime`
+- `LocalDateTime`
+
+### Implementation
+
+- The program retrieves the current system date using `LocalDate.now()`.
+- The current time is obtained with `LocalTime.now()`.
+- The current date and time together are obtained using `LocalDateTime.now()`.
+- Each value is printed to the console using the default ISO-8601 format provided by the `java.time` API.
+

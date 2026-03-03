@@ -242,3 +242,26 @@ Second format: 03-03-2026 52:49:12
 ```
 
 ---
+
+## Exercise 5
+
+### Statement
+
+Create a function that determines whether a given date is before today.
+
+### Implementation
+
+- A utility class contains a static method named `isBeforeToday()`.
+- The method receives a `LocalDate` as a parameter.
+- The current date is obtained using `LocalDate.now()`.
+- The received date is compared with the current date using `isBefore()`.
+- The method returns a boolean value indicating whether the provided date is earlier than today.
+- The result is displayed in `Main` with a descriptive message.
+
+### Example Output
+
+```
+Is this date older than today? true
+```
+
+---
